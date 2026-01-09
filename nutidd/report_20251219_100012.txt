@@ -1,0 +1,12 @@
+Nutrition Deficiency Detection Report
+Generated: 2025-12-19 10:00:12
+
+Dominant Color (skin): R=102 G=69 B=56
+
+AI Prediction:
+Vitamin A Deficiency (color-based automatic analysis)
+
+Recommendations:
+- Eat carrots, sweet potatoes, spinach, mangoes, eggs, dairy.
+- Ensure adequate dietary fats for absorption.
+- Consult doctor for deficiency testing.

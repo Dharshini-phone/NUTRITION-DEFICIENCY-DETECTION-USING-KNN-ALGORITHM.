@@ -1,0 +1,12 @@
+Nutrition Deficiency Detection Report
+Generated: 2025-11-20 18:13:18
+
+Dominant Color: R=178 G=175 B=169
+
+AI Prediction:
+Iron Deficiency (color-based automatic analysis)
+
+Recommendations:
+- Increase iron-rich foods: spinach, red meat (if non-veg), lentils, beans, beetroot, dates.
+- Pair with vitamin C (lemon/orange) to improve absorption.
+- Consult a healthcare professional for tests.

@@ -1,0 +1,11 @@
+Nutrition Deficiency Detection Report
+Generated: 2025-11-20 20:01:10
+
+Dominant Color (skin): R=166 G=121 B=105
+
+AI Prediction:
+Calcium Deficiency (color-based automatic analysis)
+
+Recommendations:
+- Dairy products, fortified plant milk, leafy greens, almonds.
+- Ensure Vitamin D for absorption.
